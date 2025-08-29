@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.4e3d19ac.css",
+    "main.js": "/static/js/main.ec4c6b8d.js",
+    "stencil-polyfills-dom.js": "/static/js/stencil-polyfills-dom.a630721a.chunk.js",
+    "stencil-polyfills-core-js.js": "/static/js/stencil-polyfills-core-js.70ba26ea.chunk.js",
+    "stencil-polyfills-css-shim.js": "/static/js/stencil-polyfills-css-shim.c6ea2eff.chunk.js",
+    "stencil-h8k-logo_2-entry-js.js": "/static/js/stencil-h8k-logo_2-entry-js.b30ed064.chunk.js",
+    "index.html": "/index.html",
+    "main.4e3d19ac.css.map": "/static/css/main.4e3d19ac.css.map",
+    "main.ec4c6b8d.js.map": "/static/js/main.ec4c6b8d.js.map",
+    "stencil-polyfills-dom.a630721a.chunk.js.map": "/static/js/stencil-polyfills-dom.a630721a.chunk.js.map",
+    "stencil-polyfills-core-js.70ba26ea.chunk.js.map": "/static/js/stencil-polyfills-core-js.70ba26ea.chunk.js.map",
+    "stencil-polyfills-css-shim.c6ea2eff.chunk.js.map": "/static/js/stencil-polyfills-css-shim.c6ea2eff.chunk.js.map",
+    "stencil-h8k-logo_2-entry-js.b30ed064.chunk.js.map": "/static/js/stencil-h8k-logo_2-entry-js.b30ed064.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4e3d19ac.css",
+    "static/js/main.ec4c6b8d.js"
+  ]
+}
